@@ -1,0 +1,28 @@
+{
+  "name": "mcp-activedirectory",
+  "version": "1.0.0",
+  "description": "MCP server for Microsoft Active Directory — on-prem LDAP and Azure AD/Entra ID user, group, computer, and OU management",
+  "type": "module",
+  "bin": {
+    "mcp-activedirectory": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "ldapts": "^4.2.6",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
